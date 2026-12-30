@@ -1,3 +1,7 @@
+![OSPO compliance](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/ndtp-styling-assets/ospo-compliance.svg) ![Days since last commit to develop branch](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/ndtp-styling-assets/develop-activity.svg) ![Last checked](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/ndtp-styling-assets/last-checked.svg)
+
+[![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/new_code?id=National-Digital-Twin_ndtp-styling-assets)
+
 # README
 
 **Repository:** `ndtp-styling-assets`  
